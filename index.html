@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1a1a2e" />
+  <title>Eric Battery Services - Sales & Repairs</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <h1 class="logo">Eric Battery Services</h1>
+      <p class="tagline">Quality Batteries | Sales | Repairs | Delivery</p>
+      <nav class="nav">
+        <a href="#products">Products</a>
+        <a href="#report-fault">Report Fault</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h2>Reliable Power for Your Vehicle</h2>
+      <p>We sell top-quality maintenance-free batteries and provide expert repair services. Describe your battery fault and we'll help you find the right solution.</p>
+      <a href="#products" class="btn btn-primary">Shop Batteries</a>
+      <a href="#report-fault" class="btn btn-secondary">Report a Fault</a>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section id="products" class="products">
+    <div class="container">
+      <h2 class="section-title">Our Batteries</h2>
+      <div class="product-grid">
+
+        <!-- Product 1: Flesh Power 90Ah -->
+        <div class="product-card">
+          <img src="images/flesh-power-90ah.jpeg" alt="Flesh Power 17 Plate Battery 90Ah" class="product-img" />
+          <div class="product-info">
+            <h3 class="product-name">Flesh Power Battery</h3>
+            <p class="product-desc">17 Plate Battery with 90Ah</p>
+            <ul class="product-specs">
+              <li>Model: N90LMF (105D31LMF)</li>
+              <li>Voltage: 12V</li>
+              <li>Capacity: 90Ah</li>
+              <li>Type: Maintenance Free</li>
+              <li>Technology: Calcium-Calcium (Ca-Ca)</li>
+              <li>Feature: Expanded Grid, Long Life</li>
+            </ul>
+            <div class="product-price">GHS 950</div>
+            <button class="btn btn-buy" data-product="Flesh Power 17 Plate 90Ah" data-price="950">Order Now</button>
+          </div>
+        </div>
+
+        <!-- Product 2: Victoria 75Ah -->
+        <div class="product-card">
+          <img src="images/victoria-75ah.jpeg" alt="Victoria 15 Plate Battery 75Ah" class="product-img" />
+          <div class="product-info">
+            <h3 class="product-name">Victoria Battery</h3>
+            <p class="product-desc">15 Plate Battery with 75Ah</p>
+            <ul class="product-specs">
+              <li>Model: CMF DIN75 57512</li>
+              <li>Voltage: 12V</li>
+              <li>Capacity: 75Ah</li>
+              <li>CCA: 510</li>
+              <li>Type: Premium Calcium Battery</li>
+              <li>Standard: Tropical Standard</li>
+            </ul>
+            <div class="product-price">GHS 750</div>
+            <button class="btn btn-buy" data-product="Victoria 15 Plate 75Ah" data-price="750">Order Now</button>
+          </div>
+        </div>
+
+        <!-- Product 3: Fresh Power 13 Plate -->
+        <div class="product-card">
+          <img src="images/fresh-power-13plate.jpeg" alt="Fresh Power 13 Plate Battery" class="product-img" />
+          <div class="product-info">
+            <h3 class="product-name">Fresh Power Battery</h3>
+            <p class="product-desc">13 Plate Battery</p>
+            <ul class="product-specs">
+              <li>Model: N90LMF (105D31LMF)</li>
+              <li>Voltage: 12V</li>
+              <li>Type: Maintenance Free</li>
+              <li>Technology: Calcium-Calcium (Ca-Ca)</li>
+              <li>Feature: Expanded Grid, Long Life</li>
+            </ul>
+            <div class="product-price">Contact for Price</div>
+            <button class="btn btn-buy" data-product="Fresh Power 13 Plate" data-price="0">Order Now</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Report Fault Section -->
+  <section id="report-fault" class="fault-section">
+    <div class="container">
+      <h2 class="section-title">Report a Battery Fault</h2>
+      <p class="fault-intro">Having issues with your battery? Describe the problem below and we'll help you find the best solution — whether it's a repair or replacement.</p>
+      <form id="faultForm" class="fault-form">
+        <div class="form-group">
+          <label for="customerName">Your Name</label>
+          <input type="text" id="customerName" name="customerName" placeholder="Enter your full name" required />
+        </div>
+        <div class="form-group">
+          <label for="customerPhone">Phone Number</label>
+          <input type="tel" id="customerPhone" name="customerPhone" placeholder="e.g. 024 XXX XXXX" required />
+        </div>
+        <div class="form-group">
+          <label for="vehicleType">Vehicle Type</label>
+          <input type="text" id="vehicleType" name="vehicleType" placeholder="e.g. Toyota Corolla 2018" />
+        </div>
+        <div class="form-group">
+          <label for="batteryBrand">Current Battery Brand (if known)</label>
+          <input type="text" id="batteryBrand" name="batteryBrand" placeholder="e.g. Flesh Power, Victoria, etc." />
+        </div>
+        <div class="form-group">
+          <label for="faultType">Type of Fault</label>
+          <select id="faultType" name="faultType" required>
+            <option value="">-- Select fault type --</option>
+            <option value="not-charging">Battery Not Charging</option>
+            <option value="dead">Battery Completely Dead</option>
+            <option value="low-power">Low Power / Weak Starting</option>
+            <option value="swollen">Swollen / Leaking Battery</option>
+            <option value="corrosion">Terminal Corrosion</option>
+            <option value="short-life">Battery Drains Quickly</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="faultDescription">Describe the Fault</label>
+          <textarea id="faultDescription" name="faultDescription" rows="5" placeholder="Please describe what's happening with your battery in detail. For example: 'My car won't start in the morning, the lights are dim, and I hear a clicking sound when I turn the key.'" required></textarea>
+        </div>
+        <div class="form-group">
+          <label for="preferredAction">What Would You Like?</label>
+          <select id="preferredAction" name="preferredAction">
+            <option value="repair">Repair my current battery</option>
+            <option value="replace">Replace with a new battery</option>
+            <option value="advice">I need advice first</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary btn-submit">Submit Fault Report</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Order Modal -->
+  <div id="orderModal" class="modal hidden">
+    <div class="modal-content">
+      <span class="modal-close">&times;</span>
+      <h2>Place Your Order</h2>
+      <p id="orderProduct" class="order-product"></p>
+      <p id="orderPrice" class="order-price"></p>
+      <form id="orderForm">
+        <div class="form-group">
+          <label for="orderName">Your Name</label>
+          <input type="text" id="orderName" name="orderName" placeholder="Full name" required />
+        </div>
+        <div class="form-group">
+          <label for="orderPhone">Phone Number</label>
+          <input type="tel" id="orderPhone" name="orderPhone" placeholder="e.g. 024 XXX XXXX" required />
+        </div>
+        <div class="form-group">
+          <label for="orderLocation">Delivery Location</label>
+          <input type="text" id="orderLocation" name="orderLocation" placeholder="e.g. Accra, Kumasi, Takoradi" required />
+        </div>
+        <div class="form-group">
+          <label for="orderNotes">Additional Notes</label>
+          <textarea id="orderNotes" name="orderNotes" rows="3" placeholder="Any special requests or vehicle details"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-submit">Confirm Order</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2 class="section-title">Contact Us</h2>
+      <div class="contact-info">
+        <div class="contact-card">
+          <span class="contact-icon">📞</span>
+          <p>Call us for enquiries and orders</p>
+        </div>
+        <div class="contact-card">
+          <span class="contact-icon">📍</span>
+          <p>Visit our shop for battery testing and installation</p>
+        </div>
+        <div class="contact-card">
+          <span class="contact-icon">🚚</span>
+          <p>We deliver batteries to your location</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Eric Battery Services. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
