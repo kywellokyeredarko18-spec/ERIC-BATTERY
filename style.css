@@ -458,8 +458,26 @@ body {
 }
 
 .modal .form-group input:focus,
+.modal .form-group select:focus,
 .modal .form-group textarea:focus {
   border-color: #0d7377;
+}
+
+.modal .form-group select {
+  background: #f9f9f9;
+  color: #333;
+  border-color: #ddd;
+}
+
+.payment-note {
+  background: #e8f5f5;
+  border: 1px solid #0d7377;
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-size: 0.9rem;
+  color: #14505c;
+  margin: 12px 0;
+  text-align: center;
 }
 
 /* Contact */

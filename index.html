@@ -192,9 +192,20 @@
           <input type="text" id="orderLocation" name="orderLocation" placeholder="e.g. Accra, Kumasi, Takoradi" required />
         </div>
         <div class="form-group">
+          <label for="orderPayment">Payment Method</label>
+          <select id="orderPayment" name="orderPayment" required>
+            <option value="">-- Select payment method --</option>
+            <option value="momo">Mobile Money (MoMo)</option>
+            <option value="cash-delivery">Cash on Delivery</option>
+            <option value="cash-shop">Pay at Shop</option>
+            <option value="bank">Bank Transfer</option>
+          </select>
+        </div>
+        <div class="form-group">
           <label for="orderNotes">Additional Notes</label>
           <textarea id="orderNotes" name="orderNotes" rows="3" placeholder="Any special requests or vehicle details"></textarea>
         </div>
+        <p class="payment-note">For Mobile Money payments, send to: <strong>0592040661</strong></p>
         <button type="submit" class="btn btn-primary btn-submit">Confirm Order</button>
       </form>
     </div>
@@ -207,7 +218,7 @@
       <div class="contact-info">
         <div class="contact-card">
           <span class="contact-icon">📞</span>
-          <p>Call us for enquiries and orders</p>
+          <p><strong>0592040661</strong><br/>Call us to buy or sell batteries</p>
         </div>
         <div class="contact-card">
           <span class="contact-icon">📍</span>
