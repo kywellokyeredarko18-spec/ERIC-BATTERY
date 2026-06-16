@@ -3,7 +3,86 @@
 (function () {
   "use strict";
 
-  // Order Modal
+  // === Owner Profile ===
+  var ownerPhoto = document.getElementById("ownerPhoto");
+  var ownerPhotoPlaceholder = document.getElementById("ownerPhotoPlaceholder");
+  var ownerPhotoInput = document.getElementById("ownerPhotoInput");
+  var changePhotoBtn = document.getElementById("changePhotoBtn");
+  var ownerName = document.getElementById("ownerName");
+  var editNameBtn = document.getElementById("editNameBtn");
+
+  // Load saved owner data from localStorage
+  var savedPhoto = localStorage.getItem("ownerPhoto");
+  var savedName = localStorage.getItem("ownerName");
+
+  if (savedPhoto) {
+    ownerPhoto.src = savedPhoto;
+    ownerPhoto.classList.add("visible");
+    ownerPhotoPlaceholder.classList.add("hidden");
+    changePhotoBtn.classList.add("visible");
+  }
+
+  if (savedName) {
+    ownerName.textContent = savedName;
+  }
+
+  // Click placeholder to upload photo
+  ownerPhotoPlaceholder.addEventListener("click", function () {
+    ownerPhotoInput.click();
+  });
+
+  // Click change photo button
+  changePhotoBtn.addEventListener("click", function () {
+    ownerPhotoInput.click();
+  });
+
+  // Handle photo upload
+  ownerPhotoInput.addEventListener("change", function (e) {
+    var file = e.target.files[0];
+    if (!file) return;
+
+    var reader = new FileReader();
+    reader.onload = function (event) {
+      var dataUrl = event.target.result;
+      ownerPhoto.src = dataUrl;
+      ownerPhoto.classList.add("visible");
+      ownerPhotoPlaceholder.classList.add("hidden");
+      changePhotoBtn.classList.add("visible");
+      localStorage.setItem("ownerPhoto", dataUrl);
+    };
+    reader.readAsDataURL(file);
+  });
+
+  // Edit owner name
+  editNameBtn.addEventListener("click", function () {
+    var isEditing = ownerName.getAttribute("contenteditable") === "true";
+    if (isEditing) {
+      // Save
+      ownerName.setAttribute("contenteditable", "false");
+      ownerName.classList.remove("editing");
+      localStorage.setItem("ownerName", ownerName.textContent.trim());
+      editNameBtn.textContent = "\u270f\ufe0f";
+    } else {
+      // Start editing
+      ownerName.setAttribute("contenteditable", "true");
+      ownerName.classList.add("editing");
+      ownerName.focus();
+      editNameBtn.textContent = "\u2714\ufe0f";
+    }
+  });
+
+  // Save name on Enter key
+  ownerName.addEventListener("keydown", function (e) {
+    if (e.key === "Enter") {
+      e.preventDefault();
+      ownerName.setAttribute("contenteditable", "false");
+      ownerName.classList.remove("editing");
+      localStorage.setItem("ownerName", ownerName.textContent.trim());
+      editNameBtn.textContent = "\u270f\ufe0f";
+    }
+  });
+
+  // === Order Modal ===
   const modal = document.getElementById("orderModal");
   const modalClose = document.querySelector(".modal-close");
   const orderProductEl = document.getElementById("orderProduct");

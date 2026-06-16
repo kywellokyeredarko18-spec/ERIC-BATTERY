@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#1a1a2e" />
+  <meta name="theme-color" content="#0d7377" />
   <title>Eric Battery Services - Sales & Repairs</title>
   <link rel="stylesheet" href="style.css" />
 </head>
@@ -14,6 +14,7 @@
       <h1 class="logo">Eric Battery Services</h1>
       <p class="tagline">Quality Batteries | Sales | Repairs | Delivery</p>
       <nav class="nav">
+        <a href="#owner">About Owner</a>
         <a href="#products">Products</a>
         <a href="#report-fault">Report Fault</a>
         <a href="#contact">Contact</a>
@@ -21,11 +22,32 @@
     </div>
   </header>
 
+  <!-- Owner Profile Section -->
+  <section id="owner" class="owner-section">
+    <div class="container">
+      <div class="owner-card">
+        <div class="owner-photo-wrapper">
+          <img id="ownerPhoto" src="" alt="Owner Photo" class="owner-photo" />
+          <div id="ownerPhotoPlaceholder" class="owner-photo-placeholder">Click to add photo</div>
+          <input type="file" id="ownerPhotoInput" accept="image/*" class="owner-photo-input" />
+          <button id="changePhotoBtn" class="change-photo-btn" title="Change Photo">📷</button>
+        </div>
+        <div class="owner-details">
+          <h2 id="ownerName" class="owner-name" contenteditable="false">Shop Owner</h2>
+          <button id="editNameBtn" class="edit-name-btn" title="Edit Name">✏️</button>
+          <p class="owner-title">Owner & Manager</p>
+          <p class="owner-location">📍 Kumasi - Atonsu Fabi</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Hero Section -->
   <section class="hero">
     <div class="container">
       <h2>Reliable Power for Your Vehicle</h2>
       <p>We sell top-quality maintenance-free batteries and provide expert repair services. Describe your battery fault and we'll help you find the right solution.</p>
+      <p class="hero-location">📍 Visit us at <strong>Kumasi - Atonsu Fabi</strong></p>
       <a href="#products" class="btn btn-primary">Shop Batteries</a>
       <a href="#report-fault" class="btn btn-secondary">Report a Fault</a>
     </div>
@@ -189,7 +211,7 @@
         </div>
         <div class="contact-card">
           <span class="contact-icon">📍</span>
-          <p>Visit our shop for battery testing and installation</p>
+          <p><strong>Kumasi - Atonsu Fabi</strong><br/>Visit our shop for battery testing and installation</p>
         </div>
         <div class="contact-card">
           <span class="contact-icon">🚚</span>
